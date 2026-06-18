@@ -11,11 +11,11 @@ This project demonstrates the complete process of **Exploratory Data Analysis (E
 ```
 EDA_Project/
 │
-├── Project.ipynb              # Complete EDA notebook
-├── Original_Dataset.xlsx      # Raw dataset
-├── Clean_Dataset.xlsx         # Cleaned dataset
-├── EDA_Report.pdf             # Final EDA report
-└── README.md                  # Project documentation
+├── Project.ipynb              
+├── Original_Dataset.xlsx      
+├── Clean_Dataset.xlsx         
+├── EDA_Report.pdf             
+└── README.md                  
 ```
 
 ---
